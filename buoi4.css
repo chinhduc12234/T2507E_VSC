@@ -1,0 +1,116 @@
+body{
+    height: 100%;
+    margin: 0%;
+    font-family: sans-serif;
+    text-align: center;
+    background-color: rgb(230, 225, 225);
+}
+
+.head{
+    margin-top: 40px;
+}
+
+.head h1{
+    color: blue;
+    font-size: 300%;
+}
+
+.head span{
+    font-weight: bold;
+}
+
+.head p {
+    max-width: 800px; 
+    margin: 0 auto;   
+    line-height: 1.6; 
+    margin-bottom: 30px;
+}
+
+
+.body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: 0 auto;  
+}
+
+
+.left {
+    background: #0047bb;
+    color: white;
+    flex: 1;
+    text-align: center;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.left img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.left p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.left button {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.right {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 40px 20px;
+    text-align: left;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* màu gạch dưới */
+.card::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 5px;
+}
+
+.card.orange::after { background: orange; }
+.card.cyan::after { background: cyan; }
+.card.blue::after { background: blue; }
+.card.yellow::after { background: gold; }
+
+.card p {
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.card a {
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+
